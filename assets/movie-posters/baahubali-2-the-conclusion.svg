@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-labelledby="poster-title poster-description">
+  <title id="poster-title">Baahubali 2: The Conclusion â€” original CineWave artwork</title>
+  <desc id="poster-description">A distinct original cinematic scene inspired by the themes of Baahubali 2: The Conclusion; not an official poster and not depicting the film's cast.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2=".18" y2="1"><stop stop-color="#142633"/><stop offset=".68" stop-color="#09141c"/><stop offset="1" stop-color="#080b10"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#f4bf79" stop-opacity=".68"/><stop offset="1" stop-color="#f4bf79" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#080b10" stop-opacity="0"/><stop offset="1" stop-color="#080b10" stop-opacity=".95"/></linearGradient>
+    <filter id="haze"><feGaussianBlur stdDeviation="32"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .08"/></feComponentTransfer><feBlend in="SourceGraphic" mode="soft-light"/></filter>
+  </defs>
+  <g filter="url(#grain)">
+    <rect width="600" height="900" fill="url(#sky)"/>
+    <ellipse cx="336" cy="206" rx="240" ry="190" fill="url(#glow)" filter="url(#haze)"/>
+    <path d="M300 180 344 275 450 250 390 340 472 420 365 406 300 500 252 404 140 428 213 340 146 258 256 279Z" fill="__WARM__" fill-opacity=".62" stroke="#f1d5a2" stroke-width="4"/><path d="M0 450 110 395l95 38 95-128 92 128 107-67 101 89v190H0Z" fill="#1a2028"/><path d="M92 495V390h416v105m-364 0v-68h312v68" fill="none" stroke="__ACCENT__" stroke-width="5"/>
+    <rect y="570" width="600" height="330" fill="url(#fade)"/>
+    <path d="M42 842h516" stroke="#45bdd0" stroke-opacity=".82" stroke-width="3"/>
+    <text x="45" y="882" fill="#d7d7d9" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">CINEWAVE ORIGINAL ART Â· NOT AN OFFICIAL POSTER</text>
+    <text x="45" y="720" fill="#fff" font-family="Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="-1"><tspan x="45" dy="0">Baahubali 2: The</tspan><tspan x="45" dy="40">Conclusion</tspan></text>
+    <rect x="12" y="12" width="576" height="876" rx="8" fill="none" stroke="#ffffff" stroke-opacity=".15" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-labelledby="poster-title poster-description">
+  <title id="poster-title">Andhadhun â€” original CineWave artwork</title>
+  <desc id="poster-description">A distinct original cinematic scene inspired by the themes of Andhadhun; not an official poster and not depicting the film's cast.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2=".18" y2="1"><stop stop-color="#28213a"/><stop offset=".68" stop-color="#0d0b15"/><stop offset="1" stop-color="#080b10"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#edb771" stop-opacity=".68"/><stop offset="1" stop-color="#edb771" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#080b10" stop-opacity="0"/><stop offset="1" stop-color="#080b10" stop-opacity=".95"/></linearGradient>
+    <filter id="haze"><feGaussianBlur stdDeviation="32"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .08"/></feComponentTransfer><feBlend in="SourceGraphic" mode="soft-light"/></filter>
+  </defs>
+  <g filter="url(#grain)">
+    <rect width="600" height="900" fill="url(#sky)"/>
+    <ellipse cx="126" cy="306" rx="240" ry="190" fill="url(#glow)" filter="url(#haze)"/>
+    <path d="M65 310h470v225H65z" fill="#10131a" stroke="__WARM__" stroke-width="5"/><path d="M90 345h420m-420 35h420m-420 35h420m-420 35h420m-420 35h420" stroke="#ece8df" stroke-opacity=".7" stroke-width="5"/><path d="M145 310v225m41-225v225m43-225v225m42-225v225m43-225v225m44-225v225m43-225v225m43-225v225" stroke="#d8d1c3" stroke-opacity=".45" stroke-width="3"/><path d="M140 235 480 450" stroke="__ACCENT__" stroke-width="15"/>
+    <rect y="570" width="600" height="330" fill="url(#fade)"/>
+    <path d="M42 842h516" stroke="#b188dd" stroke-opacity=".82" stroke-width="3"/>
+    <text x="45" y="882" fill="#d7d7d9" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">CINEWAVE ORIGINAL ART Â· NOT AN OFFICIAL POSTER</text>
+    <text x="45" y="720" fill="#fff" font-family="Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="-1"><tspan x="45" dy="0">Andhadhun</tspan></text>
+    <rect x="12" y="12" width="576" height="876" rx="8" fill="none" stroke="#ffffff" stroke-opacity=".15" stroke-width="2"/>
+  </g>
+</svg>

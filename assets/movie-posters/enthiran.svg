@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-labelledby="poster-title poster-description">
+  <title id="poster-title">Enthiran â€” original CineWave artwork</title>
+  <desc id="poster-description">A distinct original cinematic scene inspired by the themes of Enthiran; not an official poster and not depicting the film's cast.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2=".18" y2="1"><stop stop-color="#1d2434"/><stop offset=".68" stop-color="#0b1018"/><stop offset="1" stop-color="#080b10"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#e7d5aa" stop-opacity=".68"/><stop offset="1" stop-color="#e7d5aa" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#080b10" stop-opacity="0"/><stop offset="1" stop-color="#080b10" stop-opacity=".95"/></linearGradient>
+    <filter id="haze"><feGaussianBlur stdDeviation="32"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .08"/></feComponentTransfer><feBlend in="SourceGraphic" mode="soft-light"/></filter>
+  </defs>
+  <g filter="url(#grain)">
+    <rect width="600" height="900" fill="url(#sky)"/>
+    <ellipse cx="194" cy="314" rx="240" ry="190" fill="url(#glow)" filter="url(#haze)"/>
+    <path d="M180 510V360q0-47 34-47 32 0 32 44v-91q0-49 34-49 35 0 35 48v-27q0-46 33-46 35 0 35 50v43q0-40 33-40 34 0 34 42v133l-47 82H230Z" fill="#8b9b9d" fill-opacity=".38" stroke="__WARM__" stroke-width="6"/><path d="M215 425h172m-137 55h104m-65-110v72m64-95v90" stroke="__ACCENT__" stroke-width="4"/><circle cx="300" cy="287" r="11" fill="#f4f1df"/><path d="M100 515h400" stroke="#d9e3df" stroke-width="4"/>
+    <rect y="570" width="600" height="330" fill="url(#fade)"/>
+    <path d="M42 842h516" stroke="#9a8bdf" stroke-opacity=".82" stroke-width="3"/>
+    <text x="45" y="882" fill="#d7d7d9" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">CINEWAVE ORIGINAL ART Â· NOT AN OFFICIAL POSTER</text>
+    <text x="45" y="720" fill="#fff" font-family="Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="-1"><tspan x="45" dy="0">Enthiran</tspan></text>
+    <rect x="12" y="12" width="576" height="876" rx="8" fill="none" stroke="#ffffff" stroke-opacity=".15" stroke-width="2"/>
+  </g>
+</svg>

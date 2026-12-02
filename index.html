@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <title>CineWave | Feel the Movie. Book the Moment.</title>
+  <meta name="description" content="Discover what's playing and book your next cinema moment with CineWave.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark container">
+      <a class="navbar-brand brand" href="index.html"><span class="brand-mark"><i class="bi bi-ticket-perforated-fill"></i></span><span>Cine<span>Wave</span></span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="movies.html">Movies</a></li><li class="nav-item"><a class="nav-link" href="about.html">About</a></li><li class="nav-item"><a class="nav-link" href="my-bookings.html">My bookings</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions"><button class="location-button" type="button" data-location><i class="bi bi-geo-alt"></i><span>Choose city</span><i class="bi bi-chevron-down small"></i></button><a class="btn btn-outline-light btn-sm rounded-pill px-3" href="login.html" data-account-link>Sign in</a></div>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero-section">
+      <div class="hero-glow"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Your seat to something special</p>
+        <h1>Feel the Movie.<br><span>Book the Moment.</span></h1>
+        <p class="hero-copy">The lights go down. Your story begins. Find the films everyone is talking about and make tonight a movie night.</p>
+        <form class="hero-search" data-search-form>
+          <i class="bi bi-search"></i><input type="search" name="movie" placeholder="Search movies, genres, or languages" aria-label="Search movies">
+          <button class="btn btn-accent" type="submit">Explore movies <i class="bi bi-arrow-up-right"></i></button>
+        </form>
+        <div class="hero-meta"><span><i class="bi bi-stars"></i> Curated for your next night out</span><span class="hero-meta-divider"></span><span>Discover. Choose. Enjoy.</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="hero-poster hero-poster-back"></div><div class="hero-poster hero-poster-front"><span class="poster-caption">A new<br>world awaits</span></div><div class="hero-orbit"></div><div class="hero-ticket"><i class="bi bi-ticket-perforated-fill"></i></div></div>
+      <a class="scroll-cue" href="#now-showing"><span></span> Scroll to explore</a>
+    </section>
+    <section class="section-block container pb-0">
+      <div class="section-heading"><div><p class="eyebrow">Handpicked for your next night out</p><h2>Featured stories</h2></div></div>
+      <div id="featured-carousel" class="carousel slide featured-carousel" data-bs-ride="carousel">
+        <div class="carousel-indicators" id="featured-indicators"></div>
+        <div class="carousel-inner" id="featured-slides"></div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#featured-carousel" data-bs-slide="prev" aria-label="Previous featured movie"><span class="carousel-control-prev-icon" aria-hidden="true"></span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#featured-carousel" data-bs-slide="next" aria-label="Next featured movie"><span class="carousel-control-next-icon" aria-hidden="true"></span></button>
+      </div>
+    </section>
+    <section class="section-block container pt-0" aria-labelledby="home-genres-title">
+      <div class="section-heading"><div><p class="eyebrow">Find your kind of story</p><h2 id="home-genres-title">Browse all genres</h2></div><a class="text-link" href="movies.html">Explore all movies <i class="bi bi-arrow-right"></i></a></div>
+      <div class="genre-grid" id="home-genres"></div>
+    </section>
+    <section class="section-block container" id="now-showing">
+      <div class="section-heading"><div><p class="eyebrow">On the big screen</p><h2>Now showing</h2></div><a class="text-link" href="movies.html">View all movies <i class="bi bi-arrow-right"></i></a></div>
+      <div class="row g-4" id="home-now-showing"></div>
+    </section>
+    <section class="section-block container pt-0">
+      <div class="section-heading"><div><p class="eyebrow">Save the date</p><h2>Coming soon</h2></div><a class="text-link" href="movies.html?status=coming">See what's next <i class="bi bi-arrow-right"></i></a></div>
+      <div class="row g-4" id="home-coming-soon"></div>
+    </section>
+    <section class="section-block container pt-0">
+      <div class="promo-banner"><div class="promo-spark"><i class="bi bi-stars"></i></div><div><p class="eyebrow">A little more movie for less</p><h2>Your next movie night comes with <span>10% off.</span></h2><p>Use code <strong>WAVE10</strong> at checkout. Because the best moments are better together.</p></div><a href="movies.html" class="btn btn-light rounded-pill px-4">Find your film <i class="bi bi-arrow-up-right ms-2"></i></a></div>
+    </section>
+    <section class="section-block container pt-0">
+      <div class="section-heading"><div><p class="eyebrow">The crowd favourites</p><h2>Trending this week</h2></div></div>
+      <div class="row g-4" id="home-trending"></div>
+    </section>
+    <section class="section-block container pt-0">
+      <div class="section-heading"><div><p class="eyebrow">Find your screen</p><h2>Popular cinema spots</h2></div></div>
+      <div class="row g-3">
+        <div class="col-6 col-lg-3"><a class="city-card" href="movies.html" data-city="Mumbai"><i class="bi bi-geo-alt"></i><span><strong>Mumbai</strong><small>28 cinemas</small></span><i class="bi bi-arrow-up-right ms-auto"></i></a></div>
+        <div class="col-6 col-lg-3"><a class="city-card" href="movies.html" data-city="Bengaluru"><i class="bi bi-geo-alt"></i><span><strong>Bengaluru</strong><small>19 cinemas</small></span><i class="bi bi-arrow-up-right ms-auto"></i></a></div>
+        <div class="col-6 col-lg-3"><a class="city-card" href="movies.html" data-city="Delhi"><i class="bi bi-geo-alt"></i><span><strong>Delhi</strong><small>24 cinemas</small></span><i class="bi bi-arrow-up-right ms-auto"></i></a></div>
+        <div class="col-6 col-lg-3"><a class="city-card" href="movies.html" data-city="Hyderabad"><i class="bi bi-geo-alt"></i><span><strong>Hyderabad</strong><small>16 cinemas</small></span><i class="bi bi-arrow-up-right ms-auto"></i></a></div>
+      </div>
+    </section>
+    <section class="section-block container pt-0">
+      <div class="testimonial-card"><div class="testimonial-stars">★★★★★</div><blockquote>“CineWave made planning our movie night feel like part of the fun. Great seats, lovely experience, and no last-minute scramble.”</blockquote><div class="testimonial-author"><span class="avatar">AM</span><span><strong>Aria Mehta</strong><small>Movie lover, Mumbai</small></span></div><span class="quote-mark">“</span></div>
+    </section>
+    <section class="section-block container pt-0">
+      <div class="newsletter"><div><p class="eyebrow">A good story starts here</p><h2>Get the latest, <span>first.</span></h2><p>Movie drops, special offers, and a little cinema magic in your inbox.</p></div><form class="newsletter-form" data-newsletter><label class="visually-hidden" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" placeholder="Your email address" required><button class="btn btn-accent" type="submit">Join the list <i class="bi bi-arrow-right"></i></button><small>No spoilers. Unsubscribe anytime.</small></form></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container"><div class="footer-main"><div class="footer-brand"><a class="brand" href="index.html"><span class="brand-mark"><i class="bi bi-ticket-perforated-fill"></i></span><span>Cine<span>Wave</span></span></a><p>Feel the Movie. Book the Moment.</p></div><div class="footer-links"><a href="movies.html">Explore movies</a><a href="about.html">About CineWave</a><a href="my-bookings.html">My bookings</a><a href="contact.html">Contact</a></div><div class="social-links"><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a></div></div><div class="footer-bottom"><span>© <span data-year></span> CineWave. Made for movie moments.</span><span>Frontend demo · No real payment processing</span></div></div></footer>
+  <button class="back-to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toast-container" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

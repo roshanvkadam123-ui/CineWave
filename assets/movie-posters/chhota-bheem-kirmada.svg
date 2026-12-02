@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-labelledby="poster-title poster-description">
+  <title id="poster-title">Chhota Bheem: The Rise of Kirmada â€” original CineWave artwork</title>
+  <desc id="poster-description">A distinct original cinematic scene inspired by the themes of Chhota Bheem: The Rise of Kirmada; not an official poster and not depicting the film's cast.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2=".18" y2="1"><stop stop-color="#301b24"/><stop offset=".68" stop-color="#110d13"/><stop offset="1" stop-color="#080b10"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#f3c987" stop-opacity=".68"/><stop offset="1" stop-color="#f3c987" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#080b10" stop-opacity="0"/><stop offset="1" stop-color="#080b10" stop-opacity=".95"/></linearGradient>
+    <filter id="haze"><feGaussianBlur stdDeviation="32"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .08"/></feComponentTransfer><feBlend in="SourceGraphic" mode="soft-light"/></filter>
+  </defs>
+  <g filter="url(#grain)">
+    <rect width="600" height="900" fill="url(#sky)"/>
+    <ellipse cx="229" cy="199" rx="240" ry="190" fill="url(#glow)" filter="url(#haze)"/>
+    <path d="M0 485 95 390l86 40 104-190 87 143 96-121 132 198v165H0Z" fill="#25342e"/><path d="M104 505V392h90v113m22 0V344h140v161m26 0V410h111v95" fill="#121a18" stroke="__WARM__" stroke-width="4"/><path d="M274 344V245h52m-62-99 36 63 35-63" fill="none" stroke="__ACCENT__" stroke-width="6"/><path d="M0 560q145-35 290 0t310 0" fill="none" stroke="#e7c982" stroke-width="4"/>
+    <rect y="570" width="600" height="330" fill="url(#fade)"/>
+    <path d="M42 842h516" stroke="#e65d50" stroke-opacity=".82" stroke-width="3"/>
+    <text x="45" y="882" fill="#d7d7d9" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">CINEWAVE ORIGINAL ART Â· NOT AN OFFICIAL POSTER</text>
+    <text x="45" y="720" fill="#fff" font-family="Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="-1"><tspan x="45" dy="0">Chhota Bheem: The</tspan><tspan x="45" dy="40">Rise of Kirmada</tspan></text>
+    <rect x="12" y="12" width="576" height="876" rx="8" fill="none" stroke="#ffffff" stroke-opacity=".15" stroke-width="2"/>
+  </g>
+</svg>

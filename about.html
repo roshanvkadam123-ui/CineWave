@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <title>About CineWave | Feel the Movie. Book the Moment.</title>
+  <meta name="description" content="Get to know CineWave, a frontend movie discovery and ticket booking experience made for memorable movie nights.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="about">
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark container">
+      <a class="navbar-brand brand" href="index.html"><span class="brand-mark"><i class="bi bi-ticket-perforated-fill"></i></span><span>Cine<span>Wave</span></span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="movies.html">Movies</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html" aria-current="page">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="my-bookings.html">My bookings</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="location-button" type="button" data-location><i class="bi bi-geo-alt"></i><span>Choose city</span><i class="bi bi-chevron-down small"></i></button>
+          <a class="btn btn-outline-light btn-sm rounded-pill px-3" href="login.html" data-account-link>Sign in</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="container about-page">
+    <section class="about-hero" aria-labelledby="about-title">
+      <div class="about-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A front-row seat to better movie nights</p>
+        <h1 id="about-title">Meet <span>CineWave.</span></h1>
+        <p class="about-lead">Feel the Movie. Book the Moment.</p>
+        <p>We made CineWave to bring the fun back to planning a night at the movies. Discover stories, find a show, choose your seats, and get ready for the lights to go down.</p>
+        <div class="about-actions">
+          <a class="btn btn-accent" href="movies.html">Explore movies <i class="bi bi-arrow-up-right ms-2"></i></a>
+          <a class="btn btn-outline-light rounded-pill px-4" href="contact.html">Get in touch</a>
+        </div>
+      </div>
+      <div class="about-art" aria-label="CineWave celebrates the magic of cinema">
+        <div class="about-art-orbit"></div>
+        <div class="about-art-ticket"><i class="bi bi-ticket-perforated-fill"></i></div>
+        <div class="about-art-copy">
+          <span>THE BEST PLANS</span>
+          <strong>Start with<br>a story.</strong>
+          <small><i class="bi bi-stars"></i> Your next movie moment</small>
+        </div>
+        <div class="about-art-reel" aria-hidden="true"><i class="bi bi-film"></i></div>
+      </div>
+    </section>
+
+    <section class="about-story" aria-labelledby="about-story-title">
+      <div class="about-story-mark"><i class="bi bi-camera-reels"></i></div>
+      <div>
+        <p class="eyebrow">Why CineWave</p>
+        <h2 id="about-story-title">Because the movie night starts before the opening credits.</h2>
+        <p>Choosing what to watch, finding a convenient showtime, and picking just the right seats are all part of the experience. CineWave brings those little decisions together in one welcoming place, so you can spend less time planning and more time looking forward to the film.</p>
+      </div>
+    </section>
+
+    <section class="section-block about-values" aria-labelledby="about-values-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">The CineWave experience</p><h2 id="about-values-title">Made for your kind of movie night.</h2></div>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-4"><article class="about-value-card"><span><i class="bi bi-compass"></i></span><h3>Find your next favourite</h3><p>Browse films by genre, language, and rating to find a story that fits the moment.</p></article></div>
+        <div class="col-md-4"><article class="about-value-card"><span><i class="bi bi-grid-3x3-gap"></i></span><h3>Pick your perfect seat</h3><p>Choose a cinema, showtime, and seats with a clear view of your booking details.</p></article></div>
+        <div class="col-md-4"><article class="about-value-card"><span><i class="bi bi-ticket-perforated"></i></span><h3>Keep the plan together</h3><p>Review your demo booking and find your saved movie plans in My Bookings.</p></article></div>
+      </div>
+    </section>
+
+    <section class="about-demo-note" aria-label="Frontend demo information">
+      <i class="bi bi-info-circle"></i>
+      <p><strong>A note about this experience</strong><br>CineWave is a frontend demonstration. Demo account and booking details are stored in this browser; no real tickets are issued and no payments are processed.</p>
+    </section>
+
+    <section class="about-cta">
+      <div><p class="eyebrow">Your next story is waiting</p><h2>Make room for a movie moment.</h2></div>
+      <a class="btn btn-accent" href="movies.html">Browse the movies <i class="bi bi-arrow-right ms-2"></i></a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand"><a class="brand" href="index.html"><span class="brand-mark"><i class="bi bi-ticket-perforated-fill"></i></span><span>Cine<span>Wave</span></span></a><p>Feel the Movie. Book the Moment.</p></div>
+        <div class="footer-links"><a href="movies.html">Explore movies</a><a href="about.html" aria-current="page">About CineWave</a><a href="my-bookings.html">My bookings</a><a href="contact.html">Contact</a></div>
+        <div class="social-links"><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a></div>
+      </div>
+      <div class="footer-bottom"><span>© <span data-year></span> CineWave. Made for movie moments.</span><span>Frontend demo · No real payment processing</span></div>
+    </div>
+  </footer>
+  <button class="back-to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toast-container" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
